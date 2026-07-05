@@ -1,0 +1,60 @@
+{
+  "name": "agent-breaker",
+  "version": "1.0.0",
+  "description": "A universal wrapper for agent execution that acts as a financial and behavioral circuit breaker.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "demo": "tsx examples/runaway-loop-demo.ts"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "circuit-breaker",
+    "llm",
+    "openai",
+    "anthropic",
+    "gemini",
+    "cost-tracker",
+    "loop-detection",
+    "middleware"
+  ],
+  "author": "lalPratheesh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lalPratheesh/agent-breaker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lalPratheesh/agent-breaker/issues"
+  },
+  "homepage": "https://github.com/lalPratheesh/agent-breaker#readme",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.1.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.2",
+    "vitest": "^1.6.0"
+  }
+}
